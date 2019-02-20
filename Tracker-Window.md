@@ -1,3 +1,5 @@
+[[/Images/TrackerFormHelp1.png|TrackerFormHelp1.png]]
+
 A/B - Header: This can be configured in the "Header Settings" page of the "Settings" window
 * A - Header 1
 * B - Header 2
