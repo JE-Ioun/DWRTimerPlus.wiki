@@ -4,4 +4,4 @@
 * [Settings : Timer Settings](Settings-Window-Timer-Settings-page)
 * [Settings : Header Settings](Settings-Window-Header-Settings-page)
 * [Settings : Extras](Settings-Window-Extra-page)
-* [Maps Window](Maps-Window)
+* [Maps](Maps-Window)
