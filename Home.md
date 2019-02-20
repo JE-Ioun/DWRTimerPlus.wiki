@@ -8,6 +8,7 @@ Requirements -
 Timer hotkeys:
 * "*" - Start/Pause timer
 * Del - Reset Timer
+
 When entering stats on the main page, the enter button will move to the next entry.  This is to allow you to enter the information all with 1 hand.
 
 
