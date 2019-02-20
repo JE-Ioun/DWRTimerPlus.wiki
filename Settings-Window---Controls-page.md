@@ -1,4 +1,5 @@
 [[/Images/Settings-ControlsPageHelp.png|Settings-ControlsPageHelp.png]]
+
 The Controls page handles most of the input that will be needed during game play.
 
 A - Timer Start/Pause button: The application also registers the "*" key as a global hotkey for this functionality
