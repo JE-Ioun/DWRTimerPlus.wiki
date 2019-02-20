@@ -24,7 +24,7 @@ Here are some quick overviews of the different windows, settings, and features:
 * Fonts are independently configurable.
 * Background color, or image can be set.
 
-Settings Window:
+Settings Window:[Controls](Settings-Window---Controls-page)[Timer Settings](Settings-Window-Timer-Settings-page)[Header Settings](Settings-Window-Header-Settings-page)[Extras](Settings-Window-Extra-page)
 * Settings for configuring the display settings, timer, and other items for the Tracker Window.
 * Allows input of stats on a level-by-level basis for streaming audience to always know where you are in your run.
 * Start, Pause, and Reset the timer.  (This can also be done by hotkeys).
