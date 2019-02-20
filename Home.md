@@ -13,3 +13,24 @@ When entering stats on the main page, the enter button will move to the next ent
 
 
 You can add true type fonts (with ".ttf" extension) to the "Fonts" folder to add them to the font options.  This will add them to the bottom of the font dropdowns.
+
+Here are some quick overviews of the different windows, settings, and features:
+
+[Tracker Window](Tracker-Window):
+* Primary display of all tracked information.
+* Formatted for streaming.
+* All sections can be hidden, and configured from the settings window.
+* Possible sections include: Header text, Timer, Item Tracker, Stats, DL Calculations.
+* Fonts are independently configurable.
+* Background color, or image can be set.
+
+Settings Window:
+* Settings for configuring the display settings, timer, and other items for the Tracker Window.
+* Allows input of stats on a level-by-level basis for streaming audience to always know where you are in your run.
+* Start, Pause, and Reset the timer.  (This can also be done by hotkeys).
+* Show the Maps window.
+
+[Maps Window](Maps-Window):
+* Show maps for all the caves.
+* Show vanilla maps with coords help.
+* Show my personal "Bonk" routing through the caves for navigating in the dark.
