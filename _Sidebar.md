@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Tracker Window](Tracker-Window)
-* [Settings Window Controls page](Settings-Window---Controls-page)
+* [Settings Window:Controls](Settings-Window---Controls-page)
 * [Settings Window Timer Settings page](Settings-Window-Timer-Settings-page)
 * [Settings Window Header Settings page](Settings-Window-Header-Settings-page)
 * [Settings Window Extra page](Settings-Window-Extra-page)
