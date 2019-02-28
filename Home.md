@@ -1,5 +1,7 @@
 Welcome to the DWRTimerPlus wiki!
 
+For a video tutorial on usage see https://youtu.be/jto35D-bp-U or https://www.twitch.tv/videos/387803250
+
 To run the application simply decompress the .zip file, and run the executable.
 
 Requirements -
