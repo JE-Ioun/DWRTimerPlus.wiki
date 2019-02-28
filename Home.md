@@ -5,7 +5,8 @@ For a video tutorial on usage see https://youtu.be/jto35D-bp-U or https://www.tw
 To run the application simply decompress the .zip file, and run the executable.
 
 Requirements -
-.net 3.5 or higher
+.net 3.5 or higher  
+Windows operating system
 
 Timer hotkeys:
 * "*" - Start/Pause timer
